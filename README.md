@@ -12,4 +12,4 @@ if your computer (being the best it is) has the big brain to open it... QUICKLY 
 
 ## DISCLAIMER!!!
 
-for testing, educational, and prank purposes on your own devices only or to devices with permission (or to annoying people). Anywaysss... im NOT responsible for ANY HARM TO INNOCENT COMPUTERS!!!
+for testing, educational, and prank purposes on your own devices only or to devices with permission. Anywaysss... im NOT responsible for ANY HARM TO INNOCENT COMPUTERS!!!
