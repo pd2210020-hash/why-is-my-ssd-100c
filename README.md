@@ -1,10 +1,10 @@
-# zip-habibi
+# why-is-my-ssd-100c
 
 A totally harmless 9.9 MB zip file for Flipper Zero BadUSB testing. Trust me bro, it's just a tiny folder. Definitely do not extract this on your main drive.
 
 ## What's in here
 
-- `zip-habibi.zip` - Password-free zip bomb that extends to 281 TB (use at your own risk... seriously).
+- `bye-bye-ssd.zip` - Password-free zip bomb that extends to 281 TB (use at your own risk... seriously).
 - `script-testing.zip` - Password-free zip bomb made to test on local gear, extends to 5.5 GB (if works, use other file to complete script)
 
 ## Warning
