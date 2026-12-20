@@ -1,15 +1,15 @@
-# 42-Reasons-Not-To-Unzip
+# zip-habibi
 
-a totally harmless 42 kb zip file for flipper zero badusb testing. definitely do not extract this on your main drive.
+A totally harmless 45.9 MB zip file for Flipper Zero BadUSB testing. Trust me bro, it's just a tiny folder. Definitely do not extract this on your main drive.
 
-## what's in here
+## What's in here
 
-- `42.zip` — password-free copy of the classic zip bomb (use at your own risk... seriously)
+- `zip-habibi.zip` — Password-free copy of the classic zip bomb (use at your own risk... seriously).
 
-## warning
+## Warning
 
-if your computer (being the best it is) has the big brain to open it... QUICKLY CANCEL IT!!! or if it doesnt cancel just accept your fate
+If your computer (being the best it is) has the big brain to open it... **QUICKLY CANCEL IT.** And if it doesn't cancel, just accept your fate.
 
-## DISCLAIMER!!!
+## DISCLAIMER
 
-for testing, educational, and prank purposes on your own devices only or to devices with permission. Anywaysss... im NOT responsible for ANY HARM TO INNOCENT COMPUTERS!!!
+For testing, educational, and prank purposes on your own devices (or devices with permission) only. Anyway, I'm **NOT** responsible for any harm caused to innocent computers.
