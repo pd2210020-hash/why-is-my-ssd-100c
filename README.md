@@ -1,6 +1,6 @@
 # zip-habibi
 
-A totally harmless 45.9 MB zip file for Flipper Zero BadUSB testing. Trust me bro, it's just a tiny folder. Definitely do not extract this on your main drive.
+A totally harmless 9.9 MB zip file for Flipper Zero BadUSB testing. Trust me bro, it's just a tiny folder. Definitely do not extract this on your main drive.
 
 ## What's in here
 
