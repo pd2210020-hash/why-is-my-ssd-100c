@@ -11,6 +11,6 @@ A totally harmless 9.9 MB zip file for Flipper Zero BadUSB testing. Trust me bro
 
 If your computer (being the best it is) has the big brain to open it... **QUICKLY CANCEL IT.** (if it isn't the script testing one) And if it doesn't cancel, just accept your fate.
 
-## **DISCLAIMER**
+# **DISCLAIMER**
 
 For testing, educational, and prank purposes on your own devices (or devices with permission) only. Anyway, I'm **NOT** responsible for any harm caused to innocent computers.
