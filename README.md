@@ -4,7 +4,7 @@ A totally harmless 9.9 MB zip file for Flipper Zero BadUSB testing. Trust me bro
 
 ## What's in here
 
-- `zip-habibi.zip` — Password-free copy of the classic zip bomb (use at your own risk... seriously).
+- `zip-habibi.zip` — Password-free zip bomb that extends to 281 TB (use at your own risk... seriously).
 
 ## Warning
 
